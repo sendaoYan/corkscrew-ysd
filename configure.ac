@@ -20,7 +20,6 @@ case "$host_os" in
 esac
 
 AC_HEADER_STDC
-AC_HEADER_TIME
 dnl AC_CHECK_HEADERS(fcntl.h sys/ioctl.h sys/time.h unistd.h arpa/inet.h errno.h netdb.h netinet/in.h stdio.h stdlib.h string.h sys/socket.h sys/types.h)
 
 dnl AC_CHECK_TYPE
